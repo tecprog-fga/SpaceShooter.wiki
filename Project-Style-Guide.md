@@ -1,0 +1,76 @@
+## Version History
+
+| **Version** | **Date**   | **Description**                                            | **Responsable** |
+| -----       | -----      | -----                                                      | -----           |
+| 0.1         | 24/08/2018 | Create template of document                           | Adailson Santos  |
+
+## Basic Rules
+### Indentation
+The indentation is the first programming techniques, it is useful for organization of the code. In Java language is possible not using indentation without problems compilation, but the team will use the indentation in all java files and lines code.
+
+Each spacing is made with 1 tab click or 4 spaceback clicks.
+
+For illustrate, seen bellow the bad example and good example:
+ ```java
+/* Bad */
+if (this.condition <= 0) {
+this.crashCar();
+} else if (this.condition <= 2) {
+this.status("Your engine is getting old!");
+if (getBoolean("Replace?")) {
+this.replacePart();
+this.status("Engine replaced!");
+}
+} else {
+this.status("You'll need a new engine in " + this.condition + " years.");
+}
+```
+```java
+/* Good*/
+if (this.condition <= 0) {
+    this.crashCar();
+    } else if (this.condition <= 2) {
+        this.status("Your engine is getting old!");
+    if (getBoolean("Replace?")) {
+        this.replacePart();
+        this.status("Engine replaced!");
+    } else {
+        this.status("You'll need a new engine in " + this.condition + " years.");
+    }
+}
+```
+### Comments
+The comments is important for describe the representation of key term, this description is necessary for the developers because some businesses rule are easily understood when explain jointly the code.
+
+For automatize and pattern the comments format we will use Javadoc in the project from Eclipse IDE. 
+This tool is generator of documentation from the source code.
+
+#### Classes
+#### Methods
+#### Variables
+#### Constants
+
+### Significative names
+#### Classes
+#### Methods
+#### Variables
+#### Constants
+
+### Java Style Guide
+#### Declarations
+#### Types
+#### Objects
+#### Arrays
+#### Variables
+#### Constants
+
+### Condicionals
+#### If, If-Else
+### Loops
+#### For
+#### While
+#### Do-While
+#### Switch
+#### Arithmetic expressions
+
+### Declarations
