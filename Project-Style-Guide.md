@@ -85,7 +85,7 @@ public Score(int x, int y) {
 ```java
 /* Good example */
 /**
-*  This constructor initialize the object with the values in method body for create a score with params
+ * This constructor initialize the object with the values in method body for create a score with params
  * @param x
  * @param y
  */
@@ -125,9 +125,9 @@ private int count = 0;
 ```
 ```java
 /* Good example */
-/*
-* Int number for count the quantity of scores 
-*/
+/**
+ *Int number for count the quantity of scores 
+ */
 private int count = 0;
 ```
 
