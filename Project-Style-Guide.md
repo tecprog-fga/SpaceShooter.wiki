@@ -3,6 +3,7 @@
 | **Version** | **Date**   | **Description**                                            | **Responsable** |
 | -----       | -----      | -----                                                      | -----           |
 | 0.1         | 24/08/2018 | Create template of document                           | Adailson Santos  |
+| 0.2         | 26/08/2018 | Started comments information                            | Adailson Santos  |
 
 ## Basic Rules
 ### Indentation
@@ -46,6 +47,28 @@ For automatize and pattern the comments format we will use Javadoc in the projec
 This tool is generator of documentation from the source code.
 
 #### Classes
+
+There are a strategy for will write the comment easily with the Eclipse IDE. This mechanism generate the comments patter and leaves open to describe the specific comments.
+
+In first line of comments, there are the description of the class and your representation. The second line must inform the author of the code refatoring. The third line must inform the number of version.
+
+Seen bellow the bad example and good example:
+```java
+/* Bad */
+// This is a Main class for initialize the game 
+public class Main {
+}
+```
+```java
+/* Good */
+/**
+ * This is a Main class for initialize the game 
+ * @author adailson
+ * @version 1.0
+ */
+public class Main {
+}
+```
 #### Methods
 #### Variables
 #### Constants
