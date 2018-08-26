@@ -92,8 +92,22 @@ public static void main(String[] args) {
     // Method body
 }
 ```
-
 #### Variables
+The variables must also use the Javadoc pattern. So, the comment body will must have the type of variable and your representation.
+
+```java
+/* Bad */
+// Int number for count the quantity of scores 
+private int count = 0;
+```
+```java
+/* Good */
+/*
+* Int number for count the quantity of scores 
+*/
+private int count = 0;
+```
+
 #### Constants
 
 ### Significative names
