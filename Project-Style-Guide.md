@@ -12,7 +12,7 @@ The indentation is the first programming techniques, it is useful for organizati
 Each spacing is made with 1 tab click or 4 spaceback clicks.
 
 For illustrate, seen bellow the bad example and good example:
- ```java
+```java
 /* Bad */
 if (this.condition <= 0) {
 this.crashCar();
@@ -27,7 +27,7 @@ this.status("You'll need a new engine in " + this.condition + " years.");
 }
 ```
 ```java
-/* Good*/
+/* Good */
 if (this.condition <= 0) {
     this.crashCar();
     } else if (this.condition <= 2) {
@@ -75,13 +75,14 @@ public class Main {
 In the same line of reasoning, the methods must have the comment in pattern Javadoc.
 
 The first line of comment must describe how the function of the method. The second line of comment must inform the params of the method.
-
+```java
 /* Bad */
 // This is the main method for execute the game
 public static void main(String[] args) {
     // Method body
 }
-
+```
+```java
 /* Good */
 /**
  * This is the main method for execute the game
@@ -90,6 +91,7 @@ public static void main(String[] args) {
 public static void main(String[] args) {
     // Method body
 }
+```
 
 #### Variables
 #### Constants
