@@ -1,1 +1,8 @@
-Welcome to the SpaceShooter wiki!
+![sup g](https://i.imgur.com/CzNm6zz.png)
+## Double Wings: GammaDust
+
+Double Wings: GammaDust is a shoot'em up game. The player controls the great pilot Ada Wings where she must face many enemies to save the universe from the Legion Free.
+
+## Purpose
+
+Project of the course Programming Techniques as part of the undergraduate major in Software Engineering at University of Brasilia. This game was not created and neither developed by this team. The purpose of this course is to apply the programming techniques in a existing project. More information about this game, you can find [here](https://github.com/DesenhoMaster2017/SpaceShooter)
