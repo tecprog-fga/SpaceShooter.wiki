@@ -5,7 +5,7 @@ Double Wings: GammaDust is a shoot'em up game. The player controls the great pil
 
 ## Purpose
 
-Project of the course Programming Techniques as part of the undergraduate major in Software Engineering at University of Brasilia. This game was not created and neither developed by this team. The purpose of this course is to apply the programming techniques in a existing project. More information about this game, you can find [here](https://github.com/DesenhoMaster2017/SpaceShooter)
+Project of the course Programming Techniques as part of the undergraduate major in Software Engineering at University of Brasilia. This game was not created and neither developed by this team. The purpose of this course is to apply the programming techniques in a existing project. More information about this game, you can find [here](https://github.com/DesenhoMaster2017/SpaceShooter).
 
 ## Team
 
