@@ -57,6 +57,7 @@ Seen bellow the bad example and good example:
 /* Bad */
 // This is a Main class for initialize the game 
 public class Main {
+    // Class body
 }
 ```
 ```java
@@ -67,9 +68,29 @@ public class Main {
  * @version 1.0
  */
 public class Main {
+    // Class body
 }
 ```
 #### Methods
+In the same line of reasoning, the methods must have the comment in pattern Javadoc.
+
+The first line of comment must describe how the function of the method. The second line of comment must inform the params of the method.
+
+/* Bad */
+// This is the main method for execute the game
+public static void main(String[] args) {
+    // Method body
+}
+
+/* Good */
+/**
+ * This is the main method for execute the game
+ * @param args
+ */
+public static void main(String[] args) {
+    // Method body
+}
+
 #### Variables
 #### Constants
 
