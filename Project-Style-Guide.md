@@ -181,8 +181,7 @@ if (condition) {
 } else {
     statements;
 }
-```
-```java
+
 if (condition) {
     statements;
 } else if (condition) {
@@ -193,9 +192,128 @@ if (condition) {
 ```
 ### Loops
 #### For
-#### While
-#### Do-While
-#### Switch
-#### Arithmetic expressions
+A "for" declaration must follow this form:
 
+```java
+for (initialization; condition; update) {
+     instructions;
+}
+```
+```java
+/* Bad Example */
+for (int i=0;i<10;i++) {
+  /*instructions*/
+}
+```
+Utilize a space when you are going to initialize or make comparisons. Example:
+```java
+/* Good Example */
+for (int i = 0; i < 10; i += 2) {
+  /*instructions*/
+}
+```
+#### While
+A "while" instruction must possess the following form:
+```java
+while (condition) {
+    instructions;
+}
+```
+```java
+/* Bad */
+while (var<100){
+    var++;
+}
+```
+```java
+/* Good */
+while (var < 100) {
+    var++;
+}
+```
+#### Do-While
+A "do-while" must possess the following form:
+```java
+do {
+    instructions;
+} while (condition);
+```
+```java
+/* Bad Example */
+do {
+    instructions;
+}while(condition); 
+```
+```java
+/* Good Example */ 
+do {
+    instructions;
+} while (condition); 
+```
+#### Switch
+
+A "switch" declaration must possess the following form:
+```java
+switch (condition) {
+    case ABC:
+        statements;
+        /* Enters the case */
+    
+    case DEF:
+        statements;
+        break;
+    
+    case XYZ:
+        statements;
+        break;
+    
+    default:
+        statements;
+        break;
+}
+```
+```java
+/* Bad Example */
+switch (condition){
+    case ABC:
+    statements;
+    /* Enters the case */
+    
+    case DEF:
+        statements;
+        break;
+    
+    case XYZ:
+        statements;
+        break;
+    
+    default:
+        statements;
+        break;}
+```
+```java
+/* Good Example */
+switch (condition) {
+    case ABC:
+        statements;
+        break;
+    
+    case DEF:
+        statements;
+        break;
+    
+    case XYZ:
+        statements;
+        break;
+    
+    default:
+        statements;
+        break;
+}
+```
+#### Arithmetic expressions
+It's followed and example of break in a arithmetic expression. Example:
+```java
+float longName1 = longName2 * (longName3 + longName4 - longName5) + 4 * longname6;
+```
 ### Declarations
