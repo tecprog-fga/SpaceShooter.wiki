@@ -164,6 +164,30 @@ private static final int initialChances = 3;
 
 ### Condicionals
 #### If, If-Else
+The instructions class if-else must posses the following form:
+```java
+/* Bad Example*/
+
+if (condition)
+    Statement;
+```
+```java
+/* Good  Example*/
+Note: the declaration if always utilize keys, {}.
+if (condition) {
+    statements;
+} else {
+    statements;
+}
+
+if (condition) {
+    statements;
+} else if (condition) {
+    statements;
+} else {
+    statements;
+}
+```
 ### Loops
 #### For
 #### While
