@@ -149,10 +149,27 @@ private static final int initialChances = 3;
 ```
 
 ### Significative names
+
+#### Packages
+Package names are all tiny, with consecutive words simply concatenated together without being underlined. For example, com.example.deepspace, not com.example.deepSpace or com.example.deep_space.
+
 #### Classes
+Class names are written in UpperCamelCase.
+They are represented as nouns or noun phrases. For example, Character or NameExample. Interface names can also be nouns or noun phrases, but sometimes they can be adjectives or adjective phrases. For example, Readable.
+There are no specific rules or well-established conventions for naming annotation types.
+The test classes are named with the name of the class they are not testing and ending with Test. For example HashTest or HashIntegrationTest.
+
 #### Methods
+The method names are written in lowerCamelCase.
+They are represented as verbs or verbal phrases. For example, stop or sendMessage.
+
 #### Variables
+• Local variables are written in lowerCamelCase
+• The type variable is named with the following style:
+ A single capital letter, optionally followed by a single number. For example, O, V, N, I5.
+
 #### Constants
+Constant names use CONSTANT_CASE: all uppercase letters, with each word separated by a single underscore.
 
 ### Java Style Guide
 #### Declarations
