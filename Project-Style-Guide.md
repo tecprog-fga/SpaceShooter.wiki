@@ -171,17 +171,17 @@ if (condition)
     Statement;
 ```
 
+Note: the declaration if always utilize keys, {}.
+
 ```java
 /* Good  Example */
-/*
- * Note: the declaration if always utilize keys, {}.
-/*
 if (condition) {
     statements;
 } else {
     statements;
 }
-
+```
+```java
 if (condition) {
     statements;
 } else if (condition) {
@@ -194,11 +194,6 @@ if (condition) {
 #### For
 A "for" declaration must follow this form:
 
-```java
-for (initialization; condition; update) {
-     instructions;
-}
-```
 ```java
 /* Bad Example */
 for (int i=0;i<10;i++) {
@@ -214,13 +209,9 @@ for (int i = 0; i < 10; i += 2) {
 ```
 #### While
 A "while" instruction must possess the following form:
+
 ```java
-while (condition) {
-    instructions;
-}
-```
-```java
-/* Bad */
+/* Bad Example */
 while (var<100){
     var++;
 }
@@ -233,11 +224,7 @@ while (var < 100) {
 ```
 #### Do-While
 A "do-while" must possess the following form:
-```java
-do {
-    instructions;
-} while (condition);
-```
+
 ```java
 /* Bad Example */
 do {
@@ -253,25 +240,7 @@ do {
 #### Switch
 
 A "switch" declaration must possess the following form:
-```java
-switch (condition) {
-    case ABC:
-        statements;
-        /* Enters the case */
-    
-    case DEF:
-        statements;
-        break;
-    
-    case XYZ:
-        statements;
-        break;
-    
-    default:
-        statements;
-        break;
-}
-```
+
 ```java
 /* Bad Example */
 switch (condition){
