@@ -173,8 +173,26 @@ Constant names use CONSTANT_CASE: all uppercase letters, with each word separate
 
 ### Java Style Guide
 #### Declarations
-#### Types
+#### Primitive Types
+
+* Only one declaration per line;
+* There are eight primitives data types in Java:
+
+![](https://github.com/isaacborges/Reader/blob/master/primitivetypejava.png)
+
 #### Objects
+
+* Only one declaration per line;
+* The declaration must follow the rules:
+1. Declaration: The code set in bold are all variable declarations that associate a variable name with an object type.
+2. Instantiation: The new keyword is a Java operator that creates the object.
+3. Initialization: The new operator is followed by a call to a constructor, which initializes the new object.
+
+Example:
+```java
+Point originOne = new Point(23, 94);
+```
+
 #### Arrays
 #### Variables
 #### Constants
