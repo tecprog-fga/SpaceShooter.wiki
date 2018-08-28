@@ -5,6 +5,7 @@
 | 0.1         | 24/08/2018 | Create template of document                           | Adailson Santos  |
 | 0.2         | 26/08/2018 | Started comments information                            | Adailson Santos  |
 | 0.2         | 26/08/2018 | Finish comments information                            | Adailson Santos  |
+| 0.3         | 28/08/2018 | Describing declarations in Java                       | Isaac Borges |
 
 ## Basic Rules
 ### Indentation
