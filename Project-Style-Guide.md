@@ -194,8 +194,45 @@ Point originOne = new Point(23, 94);
 ```
 
 #### Arrays
+
+* Only one declaration per line;
+
+```java
+/*good example*/
+double[] finalGrade;
+
+/*bad example*/
+double finalGrade[];
+```
+
 #### Variables
+
+* Only one variable per declaration;
+* Local variables are not habitually declared at the start of their containing block or block-like construct. Instead, local variables are declared close to the point they are first used (within reason), to minimize their scope. Local variable declarations typically have initializers, or are initialized immediately after declaration.
+
+Every variable declaration (field or local) declares only one variable:
+
+```java
+/*good example*/
+double temperature;
+double precipitation;
+
+/*bad example*/
+double temperature, precipitation;
+```
+
 #### Constants
+
+* Only one constant per declaration;
+* Constant names use CONSTANT_CASE: all uppercase letters, with each word separated from the next by a single underscore.
+
+```java
+/*good example*/
+static final int DAYS_AT_WORK = 5;
+
+/*bad example*/
+static final int daysAtWork = 5;
+```
 
 ### Condicionals
 #### If, If-Else
