@@ -165,8 +165,8 @@ The method names are written in lowerCamelCase.
 They are represented as verbs or verbal phrases. For example, stop or sendMessage.
 
 #### Variables
-• Local variables are written in lowerCamelCase
-• The type variable is named with the following style:
+* Local variables are written in lowerCamelCase
+* The type variable is named with the following style:
  A single capital letter, optionally followed by a single number. For example, O, V, N, I5.
 
 #### Constants
