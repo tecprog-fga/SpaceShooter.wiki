@@ -1,0 +1,20 @@
+![Logo]()
+
+## **About**
+* [Repository Policy]()
+
+### Software Development
+* [Project Style Guide](https://github.com/tecprog-fga/SpaceShooter/wiki/Project-Style-Guide)
+
+### Boards
+* [Zenhub]()
+* [Knowledge Board & Paring Board]()
+* [Division Board](https://docs.google.com/spreadsheets/d/16kKT4Lk6XbGdCMc9yXCXv927ry8tIP8jQYWCOs2f-r8/edit?usp=sharing)
+
+### Modules Monitoring
+* [[Module 1]]
+
+## **Development Tools**
+* [Java](https://www.oracle.com/br/java/index.html)
+* [Eclipse IDE](https://www.eclipse.org/)
+* [JPLAY](http://jplay.eu/manual/)
