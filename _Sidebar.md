@@ -1,7 +1,7 @@
 ![Logo](https://image.ibb.co/j00XYU/nave2.png)
 
 ## **About**
-* [Repository Policy]()
+* [Repository Policy](https://github.com/tecprog-fga/SpaceShooter/wiki/Repository-Policy)
 
 ### Software Development
 * [Project Style Guide](https://github.com/tecprog-fga/SpaceShooter/wiki/Project-Style-Guide)
