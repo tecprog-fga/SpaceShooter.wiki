@@ -14,7 +14,7 @@
 * The development branch will be protected too and is where the work of the entire team will be unified in each final SM.
 * There are a patter for each creation of branch:
 `P01_SM01` where P01 reference the id of paring programming and SM01 the id for Sprint Module 1 in this case.
-* To avoid conflicting problems, at the beginning of each day, before developing any functionality the developer must update the branch in which he will work with the branch development, to ensure that his branch is with all the work done with the previous day and avoid greater problems using the `pull --rebase`.
+* To avoid conflicting problems, at the beginning of each day, before developing any functionality the developer must update the branch in which he will work with the branch development.
 * At the end of the sprint, the developers must submit a pull request from his branch, to branch development.
 * Branches should be deleted at the end of each SM.
 * Issues should be closed as soon as the code is accepted and integrated.
