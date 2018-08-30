@@ -358,4 +358,3 @@ It's followed and example of break in a arithmetic expression. Example:
 ```java
 float longName1 = longName2 * (longName3 + longName4 - longName5) + 4 * longname6;
 ```
-### Declarations
