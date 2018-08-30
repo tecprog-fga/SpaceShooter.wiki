@@ -8,8 +8,8 @@
 | 0.3         | 28/08/2018 | Describing declarations in Java                       | Isaac Borges |
 
 ## Basic Rules
-### Indentation
-The indentation is the first programming techniques, it is useful for organization of the code. In Java language is possible not using indentation without problems compilation, but the team will use the indentation in all java files and lines code.
+### Indentation Style
+The indentation style is the first programming techniques, it is useful for organization of the code. In Java language is possible not using indentation without problems compilation, but the team will use the indentation in all java files and lines code.
 
 Each spacing is made with 1 tab click or 4 spaceback clicks.
 
