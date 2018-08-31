@@ -10,6 +10,7 @@
 * [Zenhub]()
 * [Knowledge Board & Paring Board]()
 * [Division Board](https://docs.google.com/spreadsheets/d/16kKT4Lk6XbGdCMc9yXCXv927ry8tIP8jQYWCOs2f-r8/edit?usp=sharing)
+* [Techniques](https://github.com/tecprog-fga/SpaceShooter/wiki/Techniques)
 
 ### Sprint Modules Monitoring
 * [[Sprint Module 1]]
