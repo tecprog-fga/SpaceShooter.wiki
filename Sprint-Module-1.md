@@ -38,6 +38,14 @@ Eclipse is an integrated development environment (IDE) used in computer programm
 
 Git is a version control system for tracking changes in computer files and coordinating work on those files among multiple people. GitHub Inc. is a web-based hosting service for version control using Git. It is mostly used for computer code. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
 
+### Code Climate
+
+![sup g](https://github.com/isaacborges/Reader/blob/master/codeClimate.png)
+
+Code Climate is an open, extensible platform for ensuring code health that analyzes trillions of lines of code per week. 
+
 ## Knowledge board
 
 ![sup g](https://github.com/isaacborges/Reader/blob/master/conhecimento.png)
+
+That is the first knowledge board made by the team. The goal is to improve even more with the time.
