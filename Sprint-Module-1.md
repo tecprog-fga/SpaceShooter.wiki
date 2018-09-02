@@ -18,7 +18,13 @@ The members of the team presented some projects that should be choosed. The choo
 
 ## Technologies
 
-It is pretty simple to set up the environment to run the game. Basically, the technologies adopted by the team is:
+It is pretty simple to set up the environment to run the game. Basically, the technologies adopted by the team are:
+
+### Java
+
+![sup g](https://github.com/isaacborges/Reader/blob/master/Java.jpg)
+
+Java is a general-purpose computer-programming language that is concurrent, class-based, object-oriented,[15] and specifically designed to have as few implementation dependencies as possible.
 
 ### Eclipse
 
@@ -31,3 +37,7 @@ Eclipse is an integrated development environment (IDE) used in computer programm
 ![sup g](https://github.com/isaacborges/Reader/blob/master/github.png)
 
 Git is a version control system for tracking changes in computer files and coordinating work on those files among multiple people. GitHub Inc. is a web-based hosting service for version control using Git. It is mostly used for computer code. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
+
+## Knowledge board
+
+![sup g](https://github.com/isaacborges/Reader/blob/master/conhecimento.png)
