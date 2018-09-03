@@ -19,4 +19,4 @@
 ## **Development Tools**
 * [Java](https://www.oracle.com/br/java/index.html)
 * [Eclipse IDE](https://www.eclipse.org/)
-* [JPLAY](http://jplay.eu/manual/)
+* [JPlay](http://www2.ic.uff.br/~esteban/files/jplay/main.html)
