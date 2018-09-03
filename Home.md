@@ -14,6 +14,5 @@ Project of the course Programming Techniques as part of the undergraduate major 
 |Adailson Santos |[@adailson2](https://github.com/adailson2)|
 |Francisco Heronildo |[@FraciscoHeronildo](https://github.com/FranciscoHeronildo)|
 |Isaac Borges |[@isaacborges](https://github.com/isaacborges)|
-|Matheus Roberto |[@Matheus456](https://github.com/Matheus456)
 |Victor Rodrigues | [@VictorRodriguesS0](https://github.com/VictorRodriguesS0)|
 |Weiller Fernandes |[@WeillerFernandes](https://github.com/WeillerFernandes)|
