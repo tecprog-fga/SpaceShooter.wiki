@@ -32,14 +32,19 @@ this.status("You'll need a new engine in " + this.condition + " years.");
 /* Good example */
 if (this.condition <= 0) {
     this.crashCar();
-    } else if (this.condition <= 2) {
+    } 
+    else if (this.condition <= 2) {
         this.status("Your engine is getting old!");
-    if (getBoolean("Replace?")) {
-        this.replacePart();
-        this.status("Engine replaced!");
-    } else {
-        this.status("You'll need a new engine in " + this.condition + " years.");
+        if (getBoolean("Replace?")) {
+            this.replacePart();
+            this.status("Engine replaced!");
+        } 
+        else {
+            this.status("You'll need a new engine in " + this.condition + " years.");
     }
+}
+else{
+    //Nothing to do
 }
 ```
 ### Comments
